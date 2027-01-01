@@ -21,7 +21,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'admin@utnusantara.ac.id'],
             [
                 'name' => 'Rina Wijaya, M.Kom.',
-                'password' => Hash::make('password'),
+                'password' => Hash::make(env('ADMIN_PASSWORD', 'password')),
                 'is_admin' => true,
             ]
         );
@@ -30,7 +30,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'mahasiswa@utnusantara.ac.id'],
             [
                 'name' => 'Ahmad Fauzi',
-                'password' => Hash::make('password'),
+                'password' => Hash::make(env('ADMIN_PASSWORD', 'password')),
                 'is_admin' => false,
             ]
         );
